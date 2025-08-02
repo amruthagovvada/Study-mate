@@ -1,0 +1,14 @@
+# IBM Watson API Credentials
+IBM_WATSON_API_KEY=your_ibm_watson_api_key_here
+IBM_WATSON_URL=https://api.us-south.speech-to-text.watson.cloud.ibm.com/instances/your_instance_id
+IBM_TRANSLATOR_API_KEY=your_ibm_translator_api_key_here
+IBM_TRANSLATOR_URL=https://api.us-south.language-translator.watson.cloud.ibm.com/instances/your_instance_id
+
+# HuggingFace Model Configuration
+HUGGINGFACE_MODEL=mistralai/Mistral-7B-Instruct-v0.2
+EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+
+# Application Settings
+CHUNK_SIZE=1000
+CHUNK_OVERLAP=200
+TOP_K_RESULTS=3 
